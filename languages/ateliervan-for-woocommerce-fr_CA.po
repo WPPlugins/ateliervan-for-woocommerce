@@ -1,0 +1,165 @@
+# Copyright (C) 2026 AtelierVan
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: AtelierVan for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ateliervan-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr_CA\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-29T21:25:01+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: ateliervan-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: ateliervan-for-woocommerce.php
+msgid "AtelierVan for WooCommerce"
+msgstr "AtelierVan pour WooCommerce"
+
+#. Plugin URI of the plugin
+#: ateliervan-for-woocommerce.php
+msgid "https://ateliervan.com/espace-revendeur"
+msgstr ""
+
+#. Description of the plugin
+#: ateliervan-for-woocommerce.php
+msgid "Connect your WooCommerce store to AtelierVan in one click: approve the connection in WooCommerce, without copying any key. Orders for your AtelierVan products are then printed and shipped for you."
+msgstr "Branchez votre boutique WooCommerce à AtelierVan en un clic : approuvez le branchement dans WooCommerce, sans copier de clé. Les commandes de vos produits AtelierVan sont ensuite imprimées et expédiées pour vous."
+
+#. Author of the plugin
+#: ateliervan-for-woocommerce.php
+#: includes/class-ateliervan-wc-admin.php:53
+#: includes/class-ateliervan-wc-admin.php:54
+#: includes/class-ateliervan-wc-admin.php:139
+msgid "AtelierVan"
+msgstr ""
+
+#. Author URI of the plugin
+#: ateliervan-for-woocommerce.php
+msgid "https://ateliervan.com"
+msgstr ""
+
+#: includes/class-ateliervan-wc-admin.php:81
+msgid "Settings"
+msgstr "Réglages"
+
+#: includes/class-ateliervan-wc-admin.php:90
+#: includes/class-ateliervan-wc-admin.php:127
+msgid "You are not allowed to manage this store."
+msgstr "Vous n'avez pas le droit de gérer cette boutique."
+
+#: includes/class-ateliervan-wc-admin.php:113
+#: includes/class-ateliervan-wc-admin.php:117
+msgid "Never"
+msgstr "Jamais"
+
+#: includes/class-ateliervan-wc-admin.php:140
+msgid "Sell your AtelierVan products in this store: each order is printed and shipped for you."
+msgstr "Vendez vos produits AtelierVan dans cette boutique : chaque commande est imprimée et expédiée pour vous."
+
+#: includes/class-ateliervan-wc-admin.php:143
+msgid "Your store is disconnected from AtelierVan. The access key and the order webhook were removed."
+msgstr "Votre boutique est débranchée d'AtelierVan. La clé d'accès et l'envoi des commandes ont été retirés."
+
+#: includes/class-ateliervan-wc-admin.php:148
+msgid "Connection"
+msgstr "Branchement"
+
+#: includes/class-ateliervan-wc-admin.php:150
+msgid "Connected"
+msgstr "Branchée"
+
+#: includes/class-ateliervan-wc-admin.php:152
+msgid "Not connected"
+msgstr "Pas branchée"
+
+#: includes/class-ateliervan-wc-admin.php:159
+msgid "Access key"
+msgstr "Clé d'accès"
+
+#: includes/class-ateliervan-wc-admin.php:161
+msgid "Last used by AtelierVan"
+msgstr "Dernière utilisation par AtelierVan"
+
+#: includes/class-ateliervan-wc-admin.php:163
+msgid "Orders sent to AtelierVan"
+msgstr "Commandes envoyées à AtelierVan"
+
+#. translators: %d: number of active webhooks.
+#: includes/class-ateliervan-wc-admin.php:167
+#, php-format
+msgid "%d active webhook"
+msgid_plural "%d active webhooks"
+msgstr[0] "%d envoi de commandes actif"
+msgstr[1] "%d envois de commandes actifs"
+
+#: includes/class-ateliervan-wc-admin.php:171
+msgid "Publish your products to this store from your AtelierVan merchant space."
+msgstr "Publiez vos produits dans cette boutique depuis votre espace marchand AtelierVan."
+
+#: includes/class-ateliervan-wc-admin.php:173
+msgid "Open my merchant space"
+msgstr "Ouvrir mon espace marchand"
+
+#: includes/class-ateliervan-wc-admin.php:178
+msgid "Disconnect this store? New orders will no longer reach AtelierVan."
+msgstr "Débrancher cette boutique ? Les nouvelles commandes n'arriveront plus chez AtelierVan."
+
+#: includes/class-ateliervan-wc-admin.php:178
+#: includes/class-ateliervan-wc-admin.php:186
+msgid "Disconnect"
+msgstr "Débrancher"
+
+#: includes/class-ateliervan-wc-admin.php:182
+msgid "An earlier connection is incomplete. Disconnect it, then connect again."
+msgstr "Un branchement précédent est incomplet. Débranchez-le, puis branchez de nouveau."
+
+#: includes/class-ateliervan-wc-admin.php:190
+msgid "Click \"Connect to AtelierVan\". Your merchant space opens with this store address already filled in."
+msgstr "Cliquez sur « Brancher à AtelierVan ». Votre espace marchand s'ouvre avec l'adresse de cette boutique déjà remplie."
+
+#: includes/class-ateliervan-wc-admin.php:191
+msgid "Click \"Connect with WooCommerce\". You come back to this store, on the WooCommerce approval screen."
+msgstr "Cliquez sur « Brancher avec WooCommerce ». Vous revenez dans cette boutique, sur l'écran d'approbation de WooCommerce."
+
+#: includes/class-ateliervan-wc-admin.php:192
+msgid "Click \"Approve\". WooCommerce creates the access for AtelierVan: you never copy a key."
+msgstr "Cliquez sur « Approuver ». WooCommerce crée l'accès pour AtelierVan : vous ne copiez aucune clé."
+
+#: includes/class-ateliervan-wc-admin.php:197
+msgid "Ready"
+msgstr "Prêt"
+
+#: includes/class-ateliervan-wc-admin.php:197
+msgid "To do"
+msgstr "À faire"
+
+#: includes/class-ateliervan-wc-admin.php:207
+#: includes/class-ateliervan-wc-admin.php:209
+msgid "Connect to AtelierVan"
+msgstr "Brancher à AtelierVan"
+
+#: includes/class-ateliervan-wc-admin.php:212
+msgid "You need an AtelierVan merchant account. No account yet? You can create one on the page that opens."
+msgstr "Il vous faut un compte marchand AtelierVan. Pas encore de compte ? Vous pourrez le créer sur la page qui s'ouvre."
+
+#: includes/class-ateliervan-wc-connection.php:140
+msgid "Your store uses a secure address (https)."
+msgstr "Votre boutique utilise une adresse sécurisée (https)."
+
+#: includes/class-ateliervan-wc-connection.php:142
+msgid "Install an SSL certificate with your host, then set the site address to https in Settings > General."
+msgstr "Faites installer un certificat SSL par votre hébergeur, puis mettez l'adresse du site en https dans Réglages > Général."
+
+#: includes/class-ateliervan-wc-connection.php:145
+msgid "Readable permalinks are turned on."
+msgstr "Les permaliens lisibles sont activés."
+
+#: includes/class-ateliervan-wc-connection.php:147
+msgid "In Settings > Permalinks, choose any option other than \"Plain\", then save."
+msgstr "Dans Réglages > Permaliens, choisissez une autre option que « Simple », puis enregistrez."

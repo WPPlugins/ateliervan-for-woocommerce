@@ -1,0 +1,18 @@
+/* AtelierVan for WooCommerce - admin screen. */
+.av-wrap .av-lead { font-size: 14px; color: #50575e; margin: 4px 0 16px; }
+.av-card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 20px 24px; max-width: 720px; }
+.av-card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.av-card-head h2 { margin: 0; }
+.av-pill { display: inline-block; padding: 2px 10px; border-radius: 999px; background: #f0f0f1; color: #50575e; font-size: 12px; font-weight: 600; }
+.av-pill-ok { background: #edfaef; color: #00701a; }
+.av-facts { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 16px 0; }
+.av-facts dt { font-weight: 600; }
+.av-facts dd { margin: 0; }
+.av-steps { margin: 16px 0 12px 20px; }
+.av-steps li { margin-bottom: 6px; }
+.av-checks { margin: 12px 0; }
+.av-checks li { padding: 6px 10px; border-left: 3px solid #00a32a; background: #f6f7f7; }
+.av-checks li.av-ko { border-left-color: #d63638; }
+.av-checks .av-help { display: block; color: #50575e; margin-top: 2px; }
+.av-actions { margin: 16px 0 8px; }
+.av-disconnect { margin-top: 8px; }
